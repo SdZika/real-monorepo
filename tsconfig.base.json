@@ -10,6 +10,9 @@
     "baseUrl": ".",
     "paths": {
       "shared/*": ["shared/*"]
-    }
+    },
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "allowJs": true 
   }
 }
