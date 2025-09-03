@@ -1,6 +1,6 @@
 import express from "express";
 
-import factorialRoutes from "./routes/factorilaRoutes"
+import factorialRoutes from "./routes/factorialRoutes.js"
 
 const app = express();
 

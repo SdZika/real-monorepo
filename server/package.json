@@ -2,10 +2,11 @@
   "name": "server",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "main": "src/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon --watch src --exec node --loader ts-node/esm src/server.ts"
+    "dev": "nodemon --watch src --ext ts --exec ts-node --esm src/server.ts"
   },
   "dependencies": {}
 }
